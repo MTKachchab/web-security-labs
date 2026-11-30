@@ -1,0 +1,20 @@
+# Build and IDE
+*.class
+*.o
+*.exe
+*.jar
+*.apk
+*.dex
+.idea/
+.vscode/
+*.iml
+.DS_Store
+*.log
+__pycache__/
+*.pyc
+node_modules/
+build/
+.gradle/
+local.properties
+results.json
+.env
